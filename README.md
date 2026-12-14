@@ -121,3 +121,18 @@ at levels divisible by `k`.
 
 Keywords: order of the rightmost local pole, maximizing face,
 positive Dirichlet series, rooted forests, treewidth two.
+
+## When the finite-characteristic threshold changes
+
+[Complete characteristic classification](FPT-CHARACTERISTICS.md):
+for the graph `G_k`, the F-pure threshold equals its characteristic-zero
+log canonical threshold if and only if `p ≡ 1 (mod k)` or `p = k`.
+The bridged family has the same classification and an exact finite-level
+additivity law. For the same 20-vertex graph `G_3`, the threshold is
+`35/2` in characteristic 2 and `53/3` in characteristics 3 and
+`p ≡ 1 (mod 3)`. This is a difference in thresholds of the **ideal**,
+not a claim about F-purity of the quotient.
+
+Keywords: characteristic dependence, binomial edge ideals, exact
+F-threshold, Frobenius survival exponent, Lucas theorem, capped bipartite
+matching, log canonical threshold, positive characteristic.
