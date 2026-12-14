@@ -41,6 +41,15 @@ Keywords: complete characteristic dependence, finite Frobenius
 survival exponent, binomial edge ideals, exact F-pure threshold,
 leading digits, Lucas theorem, cubic path covers.
 
+## LaClair's Question 6.5: affirmative answer
+
+[Fractional traceability of connected unmixed graphs](LACLAIR-QUESTION-6-5.md)
+resolves the question in the 2025 paper. If a connected graph's binomial
+edge ideal is unmixed and fractional path packing attains `n−1`, the
+graph has a Hamiltonian path. The proof is combinatorial, via separator
+compression and the order structure of a bipartite residual core. It
+does not rely on the optional finite enumerations.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
