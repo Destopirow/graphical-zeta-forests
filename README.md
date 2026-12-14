@@ -203,6 +203,32 @@ Keywords: determinantal facet ideal, iterated cone, induced hole,
 chordality, nonradical ideal, square-zero element, Artin-ring certificate,
 Benedetti–Seccia–Varbaro Example 73.
 
+## Parity/permanental windmills with arbitrary complete bipartite blocks
+
+[The block windmill classification](PARITY-BIPARTITE-WINDMILL-BLOCKS.md)
+replaces each old edge of the triangle windmill by an arbitrary complete
+bipartite graph. In odd characteristic, the same decision depends only
+on the number of blocks and singleton leaves, not the sizes of the two
+parts of a block. This is not a general graph blow-up theorem.
+
+中文：把风车中每个三角形的底边换成任意完全二部图后，奇特征下的判据
+仍只取决于二部块数量和单叶数量，不取决于块的大小。
+
+## Two induced-minimal suns and the exact parity/permanental fan criterion
+
+[The suns and fans note](PARITY-SUNS-AND-FANS.md) gives two six-vertex
+induced-minimal obstructions in every odd characteristic: the 3-sun
+and the graph with one missing core edge. Their odd cycles are all
+dominating. The fan over a path is F-pure exactly when the path has
+at most six vertices; the bull and house are positive in odd characteristic.
+The proof uses signed cycle polynomials and exact balanced deletions.
+
+中文：三日图及删去一条核心边的两个六点图，是奇特征下的诱导极小反例。
+在路径上加一个全邻接顶点得到的扇图，恰在原路径至多六点时 F-pure。
+
+Keywords: parity and permanental edge ideals, induced-minimal obstructions,
+3-sun, fans, bull graph, house graph, signed cyclic factors.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
