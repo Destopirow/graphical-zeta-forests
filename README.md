@@ -254,8 +254,7 @@ necessary for the natural maximal minors to form a Gröbner basis under
 a diagonal term order when there are three or four rows. The reverse
 direction was known. A finite unit-coefficient certificate on at most
 seven columns feeds a general clique-absorption argument. The previous
-non-diagonal counterexample remains unaffected. No diagonal result in
-five or more rows is claimed here.
+non-diagonal counterexample remains unaffected. See the separate five-row extension for the next rank.
 
 中文：限制为对角项序后，三行与四行的最大面子式在原判据下都是充要，
 任意列数、任意域均成立。前面的非对角反例并不矛盾。
@@ -290,6 +289,23 @@ the unrestricted diagonal converse in ranks at least five.
 
 中文：当列数比行数多两列时，所有自然最大子式族已解析分类，
 任意域、任意行数（至少三行）成立；不主张适用于更宽并集。
+
+## Diagonal lcm-closed converse in five rows
+
+[The five-row extension](DFI-DIAGONAL-LCM-FIVE-ROWS.md) settles necessity
+of lcm-closedness for diagonal maximal-minor Gröbner bases with five
+rows, every field, and arbitrarily many columns. The induction closes
+forced facets on strictly smaller column unions before branching on a
+unit-coefficient irreducible term. It covers all 14, 87, 186, and 128
+overlapping configurations on 6–9 columns, then uses clique absorption.
+The reverse implication was already known. No claim for six or more
+rows or for non-diagonal orders is made.
+
+中文：对角项序下，五行的最大面子式是否组成 Gröbner 基，现在也有
+lcm-closed 的充要判据；任意列数及任意域成立。六行以上未由此证明。
+
+Keywords: determinantal facet ideal, five rows, diagonal Gröbner basis,
+lcm-closed converse, finite unit-coefficient certificate, interval closure.
 
 ## 中文摘要
 

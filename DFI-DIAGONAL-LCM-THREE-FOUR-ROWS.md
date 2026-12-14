@@ -45,3 +45,5 @@ is strictly increasing, is an \(r\)-facet of \(C\cap D\), and in each diagonal r
 - Khosh-Ahang Ghasr, https://arxiv.org/abs/2510.06729v2 Theorem A supplies different necessary (poor closed) and sufficient (strong closed) diagonal conditions in arbitrary dimension. That source does not assert the lcm-closed converse or the local interval-span characterization used here.
 - Run `node verify-diagonal-interval-completions.js` for the all-characteristic local rows above. It is standard Node JavaScript with no packages. The proof uses only the local finite branch certificate and the explicit global absorption lemma, not a large-clique enumeration.
 `node verify-diagonal-interval-independent.js` is a slower, separate string-encoded implementation with the order of division and pair selection reversed. It reaches the same unique local completions, with no nonunit chosen branches. A different traversal can visit a different number of states; this does not change the local conclusion.
+
+The [separate rank-five extension](DFI-DIAGONAL-LCM-FIVE-ROWS.md) uses smaller-union closure before selecting a unit-coefficient branch.
