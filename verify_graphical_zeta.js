@@ -20,6 +20,29 @@ function Rbinary(k){
   let c=0;for(;b;b>>=1,a<<=1)if(b&1)c^=a;return c&(N-1);
  }};
 }
+// Z_2[pi]/(pi^3), pi^2=2: coordinates a+b*pi encode as a+4*b.
+function Rramified3(){
+ function op(x,y,m){
+  let a=x&3,b=x>>2,c=y&3,d=y>>2;
+  if(m==1)return ((a+c)&3)+4*((b+d)&1);
+  if(m==-1)return ((a-c)&3)+4*((b-d)&1);
+  return ((a*c+2*b*d)&3)+4*((a*d+b*c)&1);
+ }
+ return {q:2,N:8,k:3,e:2,add:(a,b)=>op(a,b,1),sub:(a,b)=>op(a,b,-1),mul:(a,b)=>op(a,b,0)};
+}
+// Check the actual unweighted cycle minors before reducing them modulo 2.
+function det(A){
+ if(!A.length)return 1n;
+ return A[0].reduce((z,a,j)=>!a?z:z+(j%2?-a:a)*
+   det(A.slice(1).map(row=>row.filter((_,i)=>i!==j))),0n);
+}
+for(let l=3;l<=9;l++){
+ const A=Array.from({length:l},(_,i)=>Array.from({length:l},(_,j)=>i===j||(i+1)%l===j?1n:0n));
+ const d=det(A);
+ eq(Number(d),l%2?2:0);
+ eq(Number(d%2n),0);
+}
+eq(Number(det([[1n]])%2n),1);
 function pseudoprofiles(n,E,plus,e){
  const adj=Array.from({length:n},()=>[-1]);
  for(let [u,v] of E){adj[u].push(v);if(u!=v)adj[v].push(u);}
@@ -73,6 +96,7 @@ const cases=[
  [3,[[0,1],[1,2],[2,0]],Rmod(3,2),true],
  [3,[[0,1],[1,2],[2,0]],Rmod(2,3),true],
  [3,[[0,1],[1,2],[2,0]],Rbinary(3),true],
+ [3,[[0,1],[1,2],[2,0]],Rramified3(),true],
  [3,[[0,1],[1,2],[2,0]],Rmod(2,3),false],
  [3,[[0,1],[1,2],[2,0]],Rmod(3,2),false],
  [3,[[0,0],[0,1],[1,2],[2,0]],Rmod(2,3),true],

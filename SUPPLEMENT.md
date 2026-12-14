@@ -82,13 +82,21 @@ For a fixed vertex vector \(x\), use double counting exactly as for
 the minus case, replacing signed incidence by signless incidence.
 A nonloop row has two 1's; a loop row is a single unit. The
 row factor for a loop at \(v\) is \(x_v^2\), giving the correct
-entry \(x_v\) after column scaling. A square incidence minor is
-nonzero over the fraction field precisely when each nontrivial row
-component is of one of these forms:
+entry \(x_v\) after column scaling. Let \(K\) be the fraction
+field of the discrete valuation ring. A square submatrix of the
+(unweighted) signless incidence matrix has nonzero determinant over
+\(K\) precisely when each nontrivial row component is of one of
+these forms:
 
 1. a tree, with all but one column (its root) present;
-2. a full-column unicyclic component with an odd cycle, including the
-   case of a single loop.
+2. a full-column unicyclic component whose unique cycle is a loop;
+3. **if \(\operatorname{char}K\ne2\)**, a full-column unicyclic
+   component whose unique cycle is an ordinary odd cycle of length
+   at least three.
+
+Here a loop is the single diagonal generator and is not a doubled
+ordinary cycle. The criterion concerns the signless incidence factor;
+variable-weighted minors can additionally vanish under specialization.
 
 Indeed a connected component on \(h\) vertices has at least \(h-1\)
 rows. For a nonzero square minor each component must have as many
@@ -97,19 +105,28 @@ tree or unicycle. Trees give determinant \(\pm1\) by leaf expansion
 towards the omitted column. A unicycle strips off its leaves by unit
 pivots and its remaining ordinary cycle determinant is
 \(\pm(1-(-1)^\ell)\) for cycle length \(\ell\); a loop has determinant
-\(\pm1\) by the actual diagonal generator. Even cycles therefore vanish.
+\(\pm1\) by the actual diagonal generator. Thus ordinary even cycles vanish
+in every characteristic and ordinary odd cycles contribute
+\(\pm2\), which vanishes exactly when \(K\) has characteristic 2.
+In mixed characteristic \((0,2)\) the ordinary odd-cycle determinant
+does not vanish over \(K\): it has positive valuation \(v_\pi(2)\).
+Tree and loop determinants are units in all characteristics. Over
+the integers the determinant of a structurally admissible block
+minor is thus \(\pm2^{o(P)}\); over \(K\) it additionally vanishes
+if \(\operatorname{char}K=2\) and \(o(P)>0\).
 
 Orient each tree away from its omitted root and each odd unicycle
 cyclically with the remaining edges directed away from that cycle.
-Use \(\mathcal P_+\) for these oriented pseudoforests, with isolated
-root vertices allowed. Let \(o(P)\) count odd cycles of length at
+Use \(\mathcal P_+\) for the combinatorial family that includes trees,
+loops, and ordinary odd cycles, with isolated root vertices allowed;
+the valuation convention below restricts it in fraction characteristic 2. Let \(o(P)\) count odd cycles of length at
 least three (loops do not count). The same Smith-minor calculation gives
 \[
  r_+(b;e)=\max_{P\in\mathcal P_+}
    \left(\sum_{u\to v\in P} b_u-e\,o(P)\right),\qquad e=v_\pi(2).
 \]
 This defines \(r_+(b;\infty)\) by omitting positive-\(o(P)\) terms
-in characteristic 2. In odd residue characteristic \(e=0\).
+when \(\operatorname{char}K=2\). In odd residue characteristic \(e=0\).
 The exact positive-ask level coefficient, from summing over \(x\) and
 dividing by the cardinality of the coefficient-matrix space, is
 \[
@@ -118,9 +135,11 @@ dividing by the cardinality of the coefficient-matrix space, is
  X^{\,\sum b_v-r_+(b;0)} .
 \]
 For fixed mixed residue characteristic 2 one can replace 0 by \(e\)
-in this expression, but there is no claim of uniformity with \(q\)
-alone in characteristic 2 (their original Remark 6.18 exhibits this
-failure already for a triangle).
+in this expression. Across all DVRs with residue characteristic 2,
+\(q\) alone is insufficient: mixed-characteristic rings can have
+different finite \(e\), while equal characteristic 2 gives \(e=\infty\)
+(the authors’ original Remark 6.18 exhibits failure of uniformity
+already for a triangle).
 
 At \(e=0\) this maximum has a greedy weighted-basis realization.
 Use the real-edge signless incidence rows, augmented by the \(n\)
@@ -140,7 +159,8 @@ that an analogous combinatorial formula for \(W^-\) was unprovided.
 
 ## 6. General global formula and rightmost local pole order
 
-Any graph in the above class has global (over Z) abscissa
+For a finite simple graph in the alternating graphical-group setting
+of [the main proof](PROOF.md), the global (over Z) abscissa is
 \[
   \alpha(G)=m+\max_{k\ge1}\frac{d_k(G)+1}{k}.
 \]

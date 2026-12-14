@@ -7,7 +7,10 @@ separation by conjugacy class size. An augmented maximum-weight spanning
 tree computes the needed exponent. Rational weight-comparison cones give
 explicit combinatorial expressions for the alternating and symmetric
 adjacency series W⁻ and W⁺ (for the original W⁺ in odd residue
-characteristic).
+characteristic). Ordinary odd-cycle signless minors are nonzero only
+in fraction-field characteristic other than 2. At mixed residue
+characteristic 2 they contribute the penalty `vπ(2)` per ordinary odd
+cycle; in equal characteristic 2 those cycle contributions disappear.
 
 The same formulas refute the two integrality questions:
 
@@ -26,6 +29,8 @@ shift applied at the actual level, not always equal to one.
 共轭类计数，并证明把计数多项式改用 q−1 作变量时，各项系数都非负。
 另给出精确反例：全局收敛临界值不总是整数（连通例为 41/2），
 局部最右极点也不总是整数或半整数（连通例为 55/3）。
+对称情形里，普通奇圈子式只在分式域特征不为 2 时非零；
+混合特征下按 `vπ(2)` 计罚，自环不受此限制。
 
 - [主证明、全层计数公式与全局反例](PROOF.md)
 - [局部反例、对称情形及一般谱公式](SUPPLEMENT.md)
