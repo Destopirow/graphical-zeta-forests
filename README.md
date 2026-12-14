@@ -264,6 +264,19 @@ Keywords: determinantal facet ideals, diagonal term order, lcm-closed,
 three and four rows, clique absorption, local interval completion,
 maximal minors, Gröbner basis, all characteristics.
 
+## Diagonal maximal minors on one extra column, in arbitrary rank
+
+[The one-extra-column classification](DFI-DIAGONAL-ONE-EXTRA-COLUMN.md)
+settles every subset of maximal minors of an r-row matrix with
+r+1 columns under a diagonal order, over every field. If two
+generators share a diagonal lead variable and use exactly r+1
+columns together, their entire column-union clique is forced.
+The proof uses degrees in the Hilbert–Burch syzygies, not enumeration
+over ranks. It does not address wider unions.
+
+中文：任意行数下，若两个最大子式的并集只多一列且其对角首项相交，
+则必须补齐这一并集的所有最大子式。更宽并集仍需另证。
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
