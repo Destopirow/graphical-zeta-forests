@@ -30,3 +30,5 @@ This is a direct syzygy argument using only the standard generic Hilbert–Burch
 **Independent replay.** `node verify-diagonal-one-extra-column.js` verifies the overlapping-pair completions in ranks 2 through 6. A separate direct audit also checked all 992 small generator subsets across rationals and characteristics 2, 3, and 5. The unrestricted rank and field statements follow from the proof, not from these checks.
 
 A separate [two-extra-column theorem](DFI-DIAGONAL-TWO-EXTRA-COLUMNS.md) uses this classification to obtain an omission-graph description for r+2 columns.
+
+**Related work.** [Koichiro Tani, *Cartwright–Sturmfelsness of complementary determinantal edge ideals*, Lemma 3.4](https://arxiv.org/html/2610.07812v1) rules out multilinear universal Gröbner bases for an intermediate number of maximal minors on one extra column. The property here is different: it concerns the natural minors themselves at a fixed diagonal order. In particular the two extreme omissions do give a basis at that fixed order.
