@@ -1,5 +1,7 @@
 # Frobenius purity of complements of graphs with no triangles or four-cycles
 
+**Extension:** [Triangle-free complements](TRIANGLE-FREE-COMPLEMENTS-F-PURITY.md) removes the no-four-cycle hypothesis for odd-characteristic purity. The proof below supplies a separate linear-size signed witness under the stricter girth condition.
+
 Research note, 14 December 2026. Standalone generalization of [the odd-antihole argument](ODD-ANTIHOLES-F-PURITY.md). It uses the same explicit path polynomials, combined by an exact signed-ranking extension lemma. 
 
 **Theorem.** Let H be a finite simple graph containing no cycle of length three or four, and \(G=\overline H\). The quotient by the ordinary two-row binomial edge ideal \(J_G\) is F-pure in every odd prime characteristic. In characteristic two it is F-pure exactly when H is bipartite (this latter statement also follows from LaClair–McCullough's general classification). No H-connectedness or minimum-degree assumption is needed.

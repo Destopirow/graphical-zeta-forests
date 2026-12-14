@@ -83,6 +83,15 @@ girth, complements, LaClair–McCullough Table 1.
 
 [The co-regular classification](CO-REGULAR-CLASSIFICATION.md) answers §11 of LaClair–McCullough for all parameters and all prime characteristics. Odd antiholes are F-pure exactly in odd characteristic. The three co-XF families fail F-purity at every prime. This is a theorem about those four families, not a full arbitrary-graph classification.
 
+## Removing the four-cycle restriction
+
+[Every graph with independence number at most two](TRIANGLE-FREE-COMPLEMENTS-F-PURITY.md)
+has an F-pure binomial-edge-ideal quotient in every odd characteristic.
+Equivalently the original graph before taking its complement needs only
+to be triangle-free. Compatible local order distributions glue without
+factorial denominators. The sufficient condition is also stable under
+graph substitution and gives a paw-free-complement corollary.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
