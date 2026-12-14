@@ -59,3 +59,5 @@ Source: LaClair–McCullough, *F-purity of binomial edge ideals*, JLMS 113 (2026
 ## Replay
 
 `node verify-whiskered-antiholes.js` checks 180 named cutpoint primes, the given transitive orientations, and the absence of asteroidal triples on base cycles of lengths 5 through 19. These finite checks supplement the symbolic proof above, which covers every length and every prime.
+
+A broader theorem now [classifies arbitrary additions of one vertex to path and cycle complements](ONE-VERTEX-EXTENSIONS-F-PURITY.md), including this special case and a second induced-minimal family.

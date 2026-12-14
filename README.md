@@ -103,6 +103,28 @@ Attaching the leaf to an even antihole instead preserves F-purity at all primes.
 中文：奇圈补图本身在奇特征下是 F-pure；仅添一个叶子就变成诱导极小反例，
 而且不含星状三元组（asteroidal triple）。参见证明及独立复算脚本。
 
+## Adding one arbitrary vertex to any path or cycle complement
+
+[The complete classification](ONE-VERTEX-EXTENSIONS-F-PURITY.md)
+decides F-purity in every prime characteristic when one vertex is added
+to the complement of a path (at least four vertices) or a cycle (at least
+five). In odd characteristic, mark the base vertices not adjacent to the
+new vertex in the final graph. Each run of marked vertices bounded on both
+sides by unmarked vertices must have odd length, except that a single
+bounded pair with no other marked vertex also works. Characteristic two
+has a separate boundary bipartition test. An even antihole with the new
+vertex attached to two consecutive positions on its original cycle yields
+a second infinite asteroidal-triple-free family of minimal obstructions at
+every odd prime.
+
+中文：任意给路径或圈的补图加一个点，F-purity 已可在每个特征下直接判定；
+奇特征只需看两端被隔开的连续段的长度，特征二另有二分判据。
+
+Keywords: binomial edge ideal, one-vertex extension of an antihole,
+complement of a path, Frobenius purity, bounded run parity, asteroidal
+triple-free minimal obstruction, characteristic two, Fedder criterion,
+signed rank marginals.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
