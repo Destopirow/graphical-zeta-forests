@@ -1,5 +1,7 @@
 # Exact characteristic classification of threshold equality for the denominator family
 
+**Update:** [The complete formula](COMPLETE-FPT.md) now determines every numerical threshold and every finite Frobenius exponent for this family. This independently verified earlier note records the equality classification and a separate characteristic-two proof.
+
 Separate supplement to the [denominator-family proof](DENOMINATORS.md) and the [split-prime coefficient construction](SPLIT-PRIME-FPT.md). Graphs G_k and H_{k,M} use exactly the labeling of those notes. Thresholds in positive characteristic are taken at the homogeneous origin. No external computation is needed; the companion JS is a small exact replay.
 
 ## Results

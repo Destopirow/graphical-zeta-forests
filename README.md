@@ -23,6 +23,24 @@ No numerical optimization is needed to certify either example. A separate supple
 abscissa is a maximum over congruence levels, with the prime-divergence
 shift applied at the actual level, not always equal to one.
 
+## Exact F-pure thresholds at every prime and every Frobenius layer
+
+[The complete positive-characteristic formula](COMPLETE-FPT.md)
+computes the Frobenius survival exponent of the arbitrary-denominator
+graph family at every prime and finite level. Writing `q=p^e` with
+`e>=1`, for `G_k` it is
+`(7k−3)(q−1) − max(ceil((q−1)/k), (q/p)ceil((p−1)/k))`.
+The bridged graph's exact exponent is the sum of the copy exponents
+plus the hub-path contribution.
+
+中文：同一张 20 顶点图在特征 2、5、7 下的 F-pure 阈值分别为
+35/2、88/5、53/3。上述公式说明差异从何而来，并逐层精确给出结果。
+这是边理想的 F-pure 阈值，不是商环的 F-purity。
+
+Keywords: complete characteristic dependence, finite Frobenius
+survival exponent, binomial edge ideals, exact F-pure threshold,
+leading digits, Lucas theorem, cubic path covers.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
