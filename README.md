@@ -92,6 +92,17 @@ to be triangle-free. Compatible local order distributions glue without
 factorial denominators. The sufficient condition is also stable under
 graph substitution and gives a paw-free-complement corollary.
 
+## Single-leaf antiholes: infinite minimal obstructions in odd characteristic
+
+[Whiskered antiholes](WHISKERED-ANTIHOLES-NON-F-PURE.md) exhibit a different
+boundary: adding one leaf to an odd antihole gives a graph whose binomial-edge-ideal
+quotient fails F-purity at every prime. At every odd prime every proper
+induced subgraph is F-pure. These graphs have no asteroidal triples.
+Attaching the leaf to an even antihole instead preserves F-purity at all primes.
+
+中文：奇圈补图本身在奇特征下是 F-pure；仅添一个叶子就变成诱导极小反例，
+而且不含星状三元组（asteroidal triple）。参见证明及独立复算脚本。
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
