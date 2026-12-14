@@ -154,3 +154,12 @@ not a claim about F-purity of the quotient.
 Keywords: characteristic dependence, binomial edge ideals, exact
 F-threshold, Frobenius survival exponent, Lucas theorem, capped bipartite
 matching, log canonical threshold, positive characteristic.
+
+## The non-traceable graph in LaClair's Example 6.3
+
+[Exact finite Frobenius exponents](LACLAIR-EXAMPLE-6-3.md) resolve
+LaClair's numerical prediction (Example 6.3, Figure 7) for the
+published 10-vertex graph. The exponent is `9(q−1)` for odd primes
+and `9(q−1)−1` in characteristic two. Therefore the limiting F-pure
+threshold is 9 in every characteristic. The graph is not unmixed;
+this result does not answer that paper's Question 6.5.

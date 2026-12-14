@@ -26,7 +26,7 @@ In particular
 \]
 The characteristic-zero log canonical threshold is \(7k-3-1/k\) by the previously independently verified characteristic-zero result and primal/dual certificate. Thus equality with the characteristic-zero threshold occurs exactly for \(p\equiv1\pmod k\) or \(p=k\). For \(p\bmod k\in\{2,\ldots,k-1\}\) the exact drop is \((k-(p\bmod k))/(kp)>0\).
 
-Let \(H_{k,M}\) join M copies of \(G_k\) to the \(M\) odd vertices of a hub path \(0,1,\ldots,2M\), by one bridge from each odd vertex to \(C_0\) of its copy. Then for **every** p and q,
+Let \(H_{k,M}\) join \(M\ge1\) copies of \(G_k\) to the \(M\) odd vertices of a hub path \(0,1,\ldots,2M\), by one bridge from each odd vertex to \(C_0\) of its copy. Then for **every** p and q,
 \[
  \nu_q(J_{H_{k,M}})=M\nu_q(J_{G_k})+2M A,\qquad
  \operatorname{fpt}(J_{H_{k,M}})=M\operatorname{fpt}(J_{G_k})+2M.
@@ -64,7 +64,7 @@ Apply the same core forest row to the leading digit survivor \(a\) at p. The dig
 \[
              \sum_{e\in E(U)} \lfloor\Delta_e/r\rfloor\ge p-1.
 \]
-Since the \(N_i\) together cover U and all these floors are nonnegative, at least one \(N_i\) has floor sum at least \(\lceil(p-1)/k\rceil\). Its deficiency sum is at least \(r\lceil(p-1)/k\rceil\). When \(p\not\equiv1\pmod k\), the two ceilings \(\lceil(p-1)/k\rceil=\lceil p/k\rceil\) agree, including the prime case \(p=k\). This proves the second claimed upper bound. No limit or floating-point verification is used.
+Since the \(N_i\) together cover U and all these floors are nonnegative, at least one \(N_i\) has floor sum at least \(\lceil(p-1)/k\rceil\). Its deficiency sum is at least \(r\lceil(p-1)/k\rceil\). When \(p\not\equiv1\pmod k\), the two ceilings \(\lceil(p-1)/k\rceil=\lceil p/k\rceil\) agree, including the prime case \(p=k\). This proves the second claimed upper bound. This upper-bound step is exact at the finite level and uses no numerical approximation.
 
 ## 3. Coherent coefficient witnesses
 
