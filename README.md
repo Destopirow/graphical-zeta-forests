@@ -125,6 +125,26 @@ complement of a path, Frobenius purity, bounded run parity, asteroidal
 triple-free minimal obstruction, characteristic two, Fedder criterion,
 signed rank marginals.
 
+## One added vertex over any girth-at-least-five complement
+
+[The complete odd-characteristic classification](ONE-VERTEX-GIRTH-FIVE-F-PURITY.md)
+allows any base graph with neither triangles nor four-cycles, with one new
+vertex of arbitrary adjacency added to its complement. The criterion depends
+only on the bipartitions of the incident components of the marked base
+subgraph, with one full-star exception. A separate characteristic-two rule
+works even when the triangle-free base contains four-cycles. In the
+asteroidal-triple-free subclass there are exactly four families of
+induced-minimal odd-characteristic obstructions, including an odd cycle
+with an attached path in the underlying base.
+
+中文：把「原图是路径或圈」推广到原图没有三角形和四环的情况；任意加一点后，
+奇特征看边界所在的二分位置，特征二另有判据。没有 asteroidal triple 的这一类
+中，诱导极小反例恰有四个参数族。不是任意图的分类。
+
+Keywords: girth-five complements, one-vertex extension, Frobenius purity,
+minimal forbidden induced subgraph, odd lollipop, asteroidal triples,
+signed rankings, cutpoint minimal primes, binomial edge ideals.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的

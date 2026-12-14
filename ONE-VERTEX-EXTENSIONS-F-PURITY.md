@@ -54,3 +54,5 @@ Sources: LaClair–McCullough, *F-purity of binomial edge ideals*, §11 and Theo
 ## Independent replay
 
 `node verify-one-vertex-extensions.js` enumerates 4,048 adjacency choices over base paths on 4–10 vertices and cycles on 5–10 vertices. It checks the stated characteristic-two criterion against the possible orientations of the edges at the new vertex for each fixed bipartite core orientation (odd cycles are impossible by the core argument). It also checks the local ranking proof on 18,264 literal cutpoint-prime supports, including 2,509 genuine supports containing the new vertex which are not maximal among disconnected sets. It tests the asserted asteroidal triples and their absence in the even-cycle minimal family. These are finite checks of the construction; the proof above, not the enumeration, gives the complete result.
+
+The [one-extension classification for bases of girth at least five](ONE-VERTEX-GIRTH-FIVE-F-PURITY.md) includes every path and cycle treated here, and adds two further cases to the AT-free obstruction list.
