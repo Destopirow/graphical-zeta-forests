@@ -145,6 +145,26 @@ Keywords: girth-five complements, one-vertex extension, Frobenius purity,
 minimal forbidden induced subgraph, odd lollipop, asteroidal triples,
 signed rankings, cutpoint minimal primes, binomial edge ideals.
 
+## Generalized binomial edge ideals in any row count
+
+[The generalized versions of Theorems A and B](GENERALIZED-ROW-F-PURITY.md)
+answer the direction asked in §11 of LaClair–McCullough. For every row
+count at least two, characteristic-two F-purity is exactly weak closedness,
+and an asteroidal triple obstructs purity at every prime. An exact
+column-deletion identity for the standard diagonal splitting polynomial
+also lifts the signed-ranking positive certificates to all row counts.
+Together with row retraction this transports the stated triangle-free,
+co-regular and one-vertex-extension classifications. It does not claim
+that every two-row positive result lifts.
+
+中文：广义二项式边理想的两个问题得到解答：特征二下的判据不随行数改变，
+含 asteroidal triple 时所有正特征下一律不纯。对前面已有带权排序证书的
+正向族，新行列式恒等式给出任意行数的同一结论。
+
+Keywords: generalized binomial edge ideals, arbitrary row count,
+F-purity, LaClair–McCullough Theorems A and B, Seccia splitting polynomial,
+diagonal minors, column deletion, signed rankings, algebra retract.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
