@@ -60,3 +60,7 @@ Keywords: graphical groups, class-counting zeta functions, conjugacy classes,
 ask zeta functions, Rossmann–Voll, rooted forests, Kruskal, maximum spanning
 tree, odd unicyclic pseudoforests, Smith normal form, abscissa of convergence,
 nonintegral global abscissa, non-half-integer local pole, q−1 positivity, cograph complements, fractional path partition.
+
+## Reusing the graph result: LaClair's 2025 Conjecture 1.3
+
+[Path packing and binomial edge ideals](LACLAIR.md) proves that the characteristic-zero log canonical threshold equals LaClair's rational path-packing optimum for every finite simple graph (Part 1). Part 2 is **false**: the same 11-vertex graph used above has optimum and threshold **29/3**, certified by an explicit primal/dual pair. Hence the leading local group zeta pole is also `m+n−lct(J_G)`. This does not assert equality of F-thresholds in individual positive characteristics. Replay: `node verify-29over3.js` and `node verify-29over3-independent.js`.
