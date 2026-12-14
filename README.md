@@ -64,3 +64,21 @@ nonintegral global abscissa, non-half-integer local pole, q−1 positivity, cogr
 ## Reusing the graph result: LaClair's 2025 Conjecture 1.3
 
 [Path packing and binomial edge ideals](LACLAIR.md) proves that the characteristic-zero log canonical threshold equals LaClair's rational path-packing optimum for every finite simple graph (Part 1). Part 2 is **false**: the same 11-vertex graph used above has optimum and threshold **29/3**, certified by an explicit primal/dual pair. Hence the leading local group zeta pole is also `m+n−lct(J_G)`. This does not assert equality of F-thresholds in individual positive characteristics. Replay: `node verify-29over3.js` and `node verify-29over3-independent.js`.
+
+## Arbitrary denominators, even with maximum degree three
+
+[Explicit connected planar bipartite graphs](DENOMINATORS.md) realize
+every rational fractional part, separately, for the rightmost local pole,
+the global convergence abscissa, and the two-row binomial edge ideal's
+log canonical threshold. The leading class-counting exponent has an
+exact formula at every congruence level. For example, for each integer
+`k>=2`, the global family has a unique maximizing level `k` and
+abscissa `10k^2-3k+2+1/k`.
+
+中文：即使限制为连通、平面、二部且最大度为 3 的图，图群共轭类 ζ
+的局部最右极点、全局收敛临界值，以及对应边理想的对数典范阈值，
+各自也能实现任意有理小数部分。这里不主张得到了全局极点。
+
+Keywords: arbitrary denominator, rational fractional parts, planar bipartite
+subcubic graph, class-counting zeta function, finite congruence levels,
+fractional path packing, global convergence abscissa.
