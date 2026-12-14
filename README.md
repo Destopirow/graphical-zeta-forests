@@ -82,3 +82,16 @@ abscissa `10k^2-3k+2+1/k`.
 Keywords: arbitrary denominator, rational fractional parts, planar bipartite
 subcubic graph, class-counting zeta function, finite congruence levels,
 fractional path packing, global convergence abscissa.
+
+## Generalized binomial edge ideals and mixed thresholds
+
+[The multirow extension](MULTIROW.md) gives the characteristic-zero
+log canonical threshold for a generalized binomial edge ideal with
+all row pairs, and the whole log-canonical region for products of such
+ideals on the same column set. At three or more rows the single and
+mixed capacity polytopes have half-integer vertices, sharply contrasting
+with the all-denominator examples for two rows.
+
+Keywords: generalized binomial edge ideals, Rauh, multirow, mixed log
+canonical thresholds, LCT-polytope, half-integrality, triangle capacities,
+uncrossing, Fulton–MacPherson compactification.
