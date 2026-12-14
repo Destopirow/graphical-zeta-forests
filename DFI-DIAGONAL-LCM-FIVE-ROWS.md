@@ -35,3 +35,5 @@ The corresponding deterministic term inspections are 303855, 2184841, 4810076, 4
 `node verify-diagonal-five-independent.js` reverses pair selection and reduction order and uses a separate three-bit exponent encoding with explicit divisibility tests. It repeats all 14, 87, 186, and 128 patterns. The traversal can visit a different number of states; every chosen forcing coefficient is still a unit.
 
 An independent exact check, without shared memoization across marked pairs, also found that at widths 8 and 9 the S-pair of the initially marked pair after smaller-union closure already suffices: every candidate divisor of its selected unit head forces the goal after another closure. This is a cross-check, not an extra premise.
+
+The [later cofactor proof](DFI-DIAGONAL-LCM-THROUGH-EIGHT.md) covers ranks through eight without expanding determinants in its local verifier.

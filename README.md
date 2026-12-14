@@ -307,6 +307,23 @@ lcm-closed 的充要判据；任意列数及任意域成立。六行以上未由
 Keywords: determinantal facet ideal, five rows, diagonal Gröbner basis,
 lcm-closed converse, finite unit-coefficient certificate, interval closure.
 
+## The diagonal lcm-closed converse through eight rows
+
+[The cofactor certificate](DFI-DIAGONAL-LCM-THROUGH-EIGHT.md) extends the
+diagonal theorem to six, seven, and eight rows, so the converse holds
+through rank eight over every field and with arbitrary column count.
+A unit cofactor head gives full, explicit combinatorial forcing
+alternatives; the eight-row last local case checks 8,192 aligned
+fifteen-column pairs. This is still a result about diagonal orders and
+natural maximal minors; rank nine and above are not claimed.
+
+中文：新的余子式规则把对角项序的充要判据推进到八行，任意域、任意列数。
+八行的最后一档逐个检查 8,192 对十五列情形；不涉及非对角或九行以上。
+
+Keywords: diagonal determinantal facet ideals, lcm-closed converse,
+rank eight, cofactor certificates, strict subunion interval growth,
+combinatorial verifier, all fields.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
