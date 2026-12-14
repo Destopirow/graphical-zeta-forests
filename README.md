@@ -229,6 +229,27 @@ The proof uses signed cycle polynomials and exact balanced deletions.
 Keywords: parity and permanental edge ideals, induced-minimal obstructions,
 3-sun, fans, bull graph, house graph, signed cyclic factors.
 
+## Frobenius splitting for diagonal lcm-closed determinantal facet ideals
+
+[The general smaller-minor theorem](DFI-DIAGONAL-R-MINORS-SPLITTING.md)
+answers the diagonal lcm-closed part of Benedetti–Seccia–Varbaro
+[Remark 83](https://arxiv.org/pdf/2101.09243v2#page=36). For every
+minor size and every field, these ideals are Knutson for an explicit
+product of diagonal determinants; in positive characteristic the
+same construction gives a compatible Frobenius splitting. The new
+step is gluing clique components whose columns can overlap but whose
+diagonal leading variables are disjoint. For strictly smaller minors,
+a direct row-range test characterizes lcm-closedness across maximal
+cliques. The [maximal-minor proof](DFI-DIAGONAL-MAXIMAL-SPLITTING.md)
+also handles closed complexes in the sense of their Definition 29.
+
+中文：满足对角 lcm-closed 条件的面子式理想在任意正特征域上
+都有显式 Frobenius 分裂，结论包括非最大子式。在通常的 closed
+复形情形，这里证明的是最大子式版本。
+
+Keywords: Frobenius splitting, F-purity, Knutson, diagonal lcm-closed,
+nonmaximal minors, interval component, Benedetti–Seccia–Varbaro Remark 83.
+
 ## The diagonal lcm-closed characterization in arbitrary rank
 
 [The all-rank proof](DFI-DIAGONAL-LCM-ALL-RANKS.md) answers the diagonal
