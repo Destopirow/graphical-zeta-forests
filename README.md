@@ -1,2 +1,57 @@
-# graphical-zeta-forests
-Exact all-level graphical-group class counts, forest and Kruskal formulas for ask zeta functions, and counterexamples to Rossmann–Voll’s integrality questions.
+# Graphical groups: all-level class counts, Kruskal formulas, and nonintegral zeta exponents
+
+**Answers to Rossmann–Voll Questions 1.7 and 1.8.**
+For any finite simple graph, the graphical group’s class-counting polynomials
+at **every congruence level** have nonnegative coefficients in q−1, even after
+separation by conjugacy class size. An augmented maximum-weight spanning
+tree computes the needed exponent. Rational weight-comparison cones give
+explicit combinatorial expressions for the alternating and symmetric
+adjacency series W⁻ and W⁺ (for the original W⁺ in odd residue
+characteristic).
+
+The same formulas refute the two integrality questions:
+
+| Question | Exact counterexample |
+|---|---|
+| Is the global convergence abscissa always integral? | A 14-vertex simple graph has abscissa 39/2; adding one bridge gives a connected example with 41/2. |
+| Are all real parts of local poles half-integers? | A connected 11-vertex graph has its rightmost local pole at 55/3. |
+
+No numerical optimization is needed to certify either example. A separate supplement gives two eight-vertex cographs with equal W⁻ but different W⁻ after complementing, answering Question 10.2 negatively, and identifies the leading local defect with the fractional path-partition relaxation (part of Question 1.9). The general
+abscissa is a maximum over congruence levels, with the prime-divergence
+shift applied at the actual level, not always equal to one.
+
+## 中文摘要
+
+这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
+共轭类计数，并证明把计数多项式改用 q−1 作变量时，各项系数都非负。
+另给出精确反例：全局收敛临界值不总是整数（连通例为 41/2），
+局部最右极点也不总是整数或半整数（连通例为 55/3）。
+
+- [主证明、全层计数公式与全局反例](PROOF.md)
+- [局部反例、对称情形及一般谱公式](SUPPLEMENT.md)
+- [补图反例与分数路径划分](COMPLEMENTS.md)：`node verify_complements.js`
+- [独立有限环核验](verify_graphical_zeta.js)：`node verify_graphical_zeta.js`
+
+## Prior work and exact scope
+
+[Rossmann–Voll’s original questions](https://torossmann.github.io/files/cico.pdf#page=18)
+are the point of departure. Their later [Theorem 6.1 and Corollary 6.3](https://arxiv.org/html/2505.10263v1#S6)
+already classify the minors through animations. The alternative short
+incidence proof here is not claimed as a new minor classification.
+The later paper’s Remark 12.2 still distinguishes its W♯ formula from
+the question for W⁻. [Rossmann’s 2022 paper](https://arxiv.org/abs/2107.05564)
+settled the finite-field layer and explicitly raised higher levels.
+[Carnevale–Prosperi–Rossmann](https://arxiv.org/abs/2612.16653v1) identify
+the level-one degree with a truncated scattering-number invariant.
+The new proofs extend the level and the analytic scope, not those
+already known results. No unproved conjecture is used.
+
+The standalone verifier separately enumerates more than 3.3 million
+finite-ring vector pairs and checks the exact hand certificates.
+The all-graph and all-level statements rest on the proofs, not on the
+finite checks. This is a research note, not a journal-refereed paper.
+
+Keywords: graphical groups, class-counting zeta functions, conjugacy classes,
+ask zeta functions, Rossmann–Voll, rooted forests, Kruskal, maximum spanning
+tree, odd unicyclic pseudoforests, Smith normal form, abscissa of convergence,
+nonintegral global abscissa, non-half-integer local pole, q−1 positivity, cograph complements, fractional path partition.
