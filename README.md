@@ -59,6 +59,26 @@ unmixed bipartite binomial edge ideal is of König type. This proof
 is separate from the Question 6.5 result and does not require a
 fractional path-packing hypothesis.
 
+## Frobenius purity of complements of graphs of girth at least five
+
+[The general Frobenius-purity theorem](GIRTH-FIVE-COMPLEMENTS-F-PURITY.md):
+if the graph `H` contains neither a triangle nor a four-cycle, the
+quotient by the ordinary binomial edge ideal of its complement is F-pure
+in every odd characteristic. In characteristic two this holds exactly
+when `H` is bipartite, in line with the published characteristic-two
+classification. An [eight-polynomial proof for odd antiholes](ODD-ANTIHOLES-F-PURITY.md)
+settles that family in [LaClair–McCullough, §11 and Table 1](https://doi.org/10.1112/jlms.70474).
+This concerns F-purity of the **quotient**, not the F-pure threshold of
+the ideal. A standalone verifier constructs sparse signed rankings
+with the exact local distributions.
+
+中文：原图没有三角形和四环时，其补图对应的二项式边理想商环在每个奇
+特征都 F-pure，其中包括所有奇圈补图。结论不是前文讨论的 F-pure 阈值。
+
+Keywords: odd antihole, odd characteristic, Fedder criterion,
+F-pure binomial edge ideal quotient, star marginals, signed rankings,
+girth, complements, LaClair–McCullough Table 1.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
