@@ -277,6 +277,20 @@ over ranks. It does not address wider unions.
 中文：任意行数下，若两个最大子式的并集只多一列且其对角首项相交，
 则必须补齐这一并集的所有最大子式。更宽并集仍需另证。
 
+## Diagonal maximal minors on two extra columns
+
+[The two-extra-column classification](DFI-DIAGONAL-TWO-EXTRA-COLUMNS.md)
+settles natural diagonal Gröbner bases on r+2 columns for every r ≥ 3,
+over every field. The omission graph gives four cases: pairwise
+coprime leads, one full submatrix with its possible extra minor,
+two complete interval cliques, or all minors. It proves local
+interval-span closure for an r+2-column union analytically, using
+Eagon–Northcott row syzygies. It does not settle arbitrary unions or
+the unrestricted diagonal converse in ranks at least five.
+
+中文：当列数比行数多两列时，所有自然最大子式族已解析分类，
+任意域、任意行数（至少三行）成立；不主张适用于更宽并集。
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
