@@ -165,6 +165,25 @@ Keywords: generalized binomial edge ideals, arbitrary row count,
 F-purity, LaClair–McCullough Theorems A and B, Seccia splitting polynomial,
 diagonal minors, column deletion, signed rankings, algebra retract.
 
+## Parity and permanental edge ideals: a separate Frobenius-purity direction
+
+[Odd-cycle domination and windmills](PARITY-PERMANENTAL-F-PURITY.md)
+treat two different graph ideals from the ordinary binomial edge ideal.
+In odd characteristic, an undominated vertex outside an odd cycle in its
+component obstructs F-purity. This criterion alone is not sufficient: a
+windmill with two triangles and one center leaf is already a counterexample.
+The note completely classifies triangle windmills, proves positivity for
+complete multipartite graphs, and separates the characteristic-two
+classification for parity and permanental ideals.
+
+中文：奇偶和永久式边理想的商环要和普通二项式边理想区分。
+奇特征下，F-pure 要求每个奇圈支配其连通分量；但满足这个必要条件
+不一定够。共用中心的三角风车族已完整分类。
+
+Keywords: parity binomial edge ideals, permanental edge ideals,
+F-purity, odd-cycle domination, triangle windmills, complete multipartite
+graphs, sign-split disconnectors, Kahle–Sarmiento–Windisch.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
