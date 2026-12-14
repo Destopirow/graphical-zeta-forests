@@ -184,6 +184,25 @@ Keywords: parity binomial edge ideals, permanental edge ideals,
 F-purity, odd-cycle domination, triangle windmills, complete multipartite
 graphs, sign-split disconnectors, Kahle–Sarmiento–Windisch.
 
+## Determinantal facet ideals of iterated graph cones
+
+[Induced holes obstruct radicality](CONED-DETERMINANTAL-FACET-IDEALS.md)
+for the maximal facet minors on an iterated cone over a graph. An induced
+chordless cycle of any length at least four gives a nonzero nilpotent
+over every field and for every number of cone vertices at least one.
+The certificate has explicit exponent at most twice the cycle length
+minus six. The square case was already known computationally; the note
+gives a square-zero certificate and the general hole construction.
+This gives a necessary chordality condition, not a converse, and is
+about maximal facet minors rather than generalized 2-minor ideals.
+
+中文：给图反复取锥后，只要底图含诱导无弦圈，就能显式写出一个非零幂零元。
+这在任意域、任意锥层数都成立。已有四圈计算反例在文中明确注明。
+
+Keywords: determinantal facet ideal, iterated cone, induced hole,
+chordality, nonradical ideal, square-zero element, Artin-ring certificate,
+Benedetti–Seccia–Varbaro Example 73.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
