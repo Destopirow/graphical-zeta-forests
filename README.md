@@ -246,6 +246,24 @@ Keywords: determinantal facet ideal, lcm-closed, Question 2.18,
 Almousa and VandeBogert, Buchberger criterion, maximal minors,
 non-diagonal monomial order.
 
+## Diagonal lcm-closed converse for three and four rows
+
+[The diagonal theorem](DFI-DIAGONAL-LCM-THREE-FOUR-ROWS.md) proves, in
+every field and with arbitrarily many columns, that lcm-closedness is
+necessary for the natural maximal minors to form a Gröbner basis under
+a diagonal term order when there are three or four rows. The reverse
+direction was known. A finite unit-coefficient certificate on at most
+seven columns feeds a general clique-absorption argument. The previous
+non-diagonal counterexample remains unaffected. No diagonal result in
+five or more rows is claimed here.
+
+中文：限制为对角项序后，三行与四行的最大面子式在原判据下都是充要，
+任意列数、任意域均成立。前面的非对角反例并不矛盾。
+
+Keywords: determinantal facet ideals, diagonal term order, lcm-closed,
+three and four rows, clique absorption, local interval completion,
+maximal minors, Gröbner basis, all characteristics.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
