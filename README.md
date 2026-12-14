@@ -108,3 +108,16 @@ claim is made for the other congruence classes.
 Keywords: F-pure threshold, Frobenius powers, binomial edge ideal,
 positive characteristic, cyclotomic congruence, split prime, exact
 coefficient certificate, subcubic treewidth two.
+
+## Order of the rightmost local pole
+
+[The pole-order extension](POLE-ORDERS.md) computes the entire
+maximizing defect face of the denominator graphs. The rightmost
+local pole has order `2k−1` for `G_k` and `M(2k−2)+1` for
+`H_{k,M}`. These orders refer to local conjugacy-class-counting
+factors only. The proof uses positive coefficients to rule out
+cancellation, and includes exact maximizing lattice-point counts
+at levels divisible by `k`.
+
+Keywords: order of the rightmost local pole, maximizing face,
+positive Dirichlet series, rooted forests, treewidth two.
