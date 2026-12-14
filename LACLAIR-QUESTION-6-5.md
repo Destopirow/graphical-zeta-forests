@@ -1,6 +1,6 @@
 # Fractional traceability of connected unmixed binomial edge ideal graphs
 
-Research note, 14 December 2026. This answers **Question 6.5** of Adam LaClair, *Invariants of binomial edge ideals via linear programs*, J. Algebr. Comb. **62**, 16 (2025), https://doi.org/10.1007/s10801-025-01439-x, affirmatively. It supersedes the open-status sentence in our earlier bounded note; that note's computations are not used here. The separate Question 5.11 without the fractional hypothesis is not answered by this argument.
+Research note, 14 December 2026. This answers **Question 6.5** of Adam LaClair, *Invariants of binomial edge ideals via linear programs*, J. Algebr. Comb. **62**, 16 (2025), https://doi.org/10.1007/s10801-025-01439-x, affirmatively. It supersedes the open-status sentence in our earlier bounded note; that note's computations are not used here. The separate [Question 5.11](LACLAIR-QUESTION-5-11.md), without the fractional hypothesis in the bipartite case, has its own proof.
 
 ## Theorem and conventions
 

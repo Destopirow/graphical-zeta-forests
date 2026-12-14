@@ -50,6 +50,15 @@ graph has a Hamiltonian path. The proof is combinatorial, via separator
 compression and the order structure of a bipartite residual core. It
 does not rely on the optional finite enumerations.
 
+## LaClair's Question 5.11: the bipartite case without fractional saturation
+
+[Hamiltonian paths in unmixed bipartite graphs](LACLAIR-QUESTION-5-11.md)
+answers Question 5.11 affirmatively: every connected bipartite graph
+with an unmixed binomial edge ideal is traceable. Consequently any
+unmixed bipartite binomial edge ideal is of König type. This proof
+is separate from the Question 6.5 result and does not require a
+fractional path-packing hypothesis.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
