@@ -46,14 +46,9 @@ function signedOrders(n,E){
    const order=s.split(",").map(Number),i=order.indexOf(v),before=order.slice(0,i).sort(byNum),k=before.join(",");
    subsets.set(k,(subsets.get(k)||0)+w);
    const goal=canonical(v,before,order.slice(i+1));
-   for(let j=0;j<goal.length;j++){
-    let q=order.indexOf(goal[j]);
-    while(q>j){
-     assert(order[q]!==v&&order[q-1]!==v);
-     add(order.concat(tail),-w);
-     [order[q],order[q-1]]=[order[q-1],order[q]];
-     add(order.concat(tail),w);q--;
-    }
+   if(goal.join(',')!==s){
+    add(order.concat(tail),-w);
+    add(goal.concat(tail),w);
    }
   }
   for(const [k,w] of subsets){const length=k===""?0:k.split(",").length;assert.equal(w,N[v].size===0?2:(length===0||length===N[v].size?1:0));}
@@ -65,6 +60,7 @@ function signedOrders(n,E){
   assert.equal(Q.get(A),L.length?1:2);assert.equal(Q.get(B),L.length?1:2);
  }
  assert.equal([...map.values()].reduce((a,b)=>a+b,0),2);
+ assert(map.size<=2+16*E.length,'linear support bound');
  return {orders:map.size,doubleTopCoefficient:2,checkedStars:n};
 }
 const cycle=n=>seq(n).map(i=>[i,(i+1)%n]);

@@ -52,7 +52,7 @@ For completeness, if H is bipartite, placing its two bipartition sets in success
 
 The linear extension argument is existential but exact and is a finite algorithm by solving the restriction matrix over \(\mathbf F_p\). The earlier odd-cycle note gives an explicit eight-polynomial construction for the cyclic case. The graph restriction here is on H, not on G. Other co-regular families in the original question are not covered, nor is there a claim for complements of general graphs with triangles or four-cycles.
 
-## Optional polynomial-size construction
+## Optional linear-size signed witness
 
 The prescribed extreme/reverse marginals also have a direct sparse
 construction. Start with any order and its reversal, each of weight
@@ -76,18 +76,24 @@ on before-neighbor subsets is
 Summing over \(w\in B\) gives the required correction
 \(\tfrac12(e_{N_H(v)}+e_\varnothing-e_A-e_B)\). Do this for every \(v\).
 Within each before-neighbor subset, move its full local-order mass
-to a single canonical leaf order by adjacent leaf exchanges on either
-side of the center. Each exchange affects only \(C_v\), as in the
-lemma. For the two extreme subsets choose the prescribed mutually
-reverse orders. All other subsets have total mass zero, so their
-canonical terms cancel. This yields the prescribed full marginals.
+to a single canonical ordering. This needs just two global terms: place
+each of the old and new local orders first and append the same fixed
+external order. A different context contains at most one leaf of the
+star. If it also contains the center, their relative order is unchanged
+because the before-neighbor subset is fixed. In either case its full
+marginal is therefore unchanged. For the two extreme subsets choose the
+prescribed mutually reverse orders. The other subsets have total mass
+zero, so their canonical terms cancel.
 
-Each rectangle uses four global orders. At \(C_v\) there are at most
-\(2+4\deg(v)\) different local terms before normalization, and each
-requires at most \(O((\deg(v)+1)^2)\) adjacent leaf exchanges. Thus the
-construction uses \(O(\sum_v(\deg(v)+1)^3)\) global order terms; every
-coefficient is a half-integer before passing to the prime field. The
-standalone `verify-signed-rankings.js` performs this construction using
+Let $m=|E(H)|$. In the initial total order every H-edge contributes
+to exactly one after-neighbor set, so the rectangle count is $m$.
+At context $C_v$ the pre-normalization support is at most $2+4r_v$,
+where $r_v$ is the number of rectangles made for $v$; other rectangles
+do not change it. Only contexts with degree at least two need an order
+transfer; there are at most $m$ such contexts. Counting each rectangle
+as four orders and each transfer as two gives at most $2+16m$ global
+order terms, before cancellations. The weights are all half-integers.
+The standalone `verify-signed-rankings.js` performs this construction using
 doubled integer weights, including on a 51-cycle and on the Petersen
 graph; it checks the full local marginals, not only pairwise
 comparisons. The proof above does not rely on running it.
