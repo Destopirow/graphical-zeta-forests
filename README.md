@@ -229,6 +229,23 @@ The proof uses signed cycle polynomials and exact balanced deletions.
 Keywords: parity and permanental edge ideals, induced-minimal obstructions,
 3-sun, fans, bull graph, house graph, signed cyclic factors.
 
+## A non-lcm-closed maximal-minor Gröbner basis for a fixed term order
+
+[The counterexample](DFI-LCM-CLOSED-COUNTEREXAMPLE.md) addresses
+Almousa–VandeBogert's Question 2.18 (v4; Question 2.19 in v3) in its
+fixed arbitrary term-order sense. Three maximal minors of a generic 3 × 4 matrix give a reduced Gröbner basis for an explicit
+non-diagonal weighted order, although the clique-intersection
+condition of lcm-closedness fails in that order. An explicit
+nonzero ordinary diagonal remainder shows why this does not settle
+the diagonal or universal interpretations.
+
+中文：在一个明确的非对角项序下，三个最大子式组成约化 Gröbner 基，
+但不满足 lcm-closed。只否定固定任意项序版本，不否定对角或全项序版本。
+
+Keywords: determinantal facet ideal, lcm-closed, Question 2.18,
+Almousa and VandeBogert, Buchberger criterion, maximal minors,
+non-diagonal monomial order.
+
 ## 中文摘要
 
 这篇笔记用**最大权生成树**计算任意简单图对应图群在每个同余层的
