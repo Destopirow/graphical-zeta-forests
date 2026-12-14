@@ -229,6 +229,25 @@ The proof uses signed cycle polynomials and exact balanced deletions.
 Keywords: parity and permanental edge ideals, induced-minimal obstructions,
 3-sun, fans, bull graph, house graph, signed cyclic factors.
 
+## The diagonal lcm-closed characterization in arbitrary rank
+
+[The all-rank proof](DFI-DIAGONAL-LCM-ALL-RANKS.md) answers the diagonal
+restriction of [Almousa–VandeBogert Question 2.18](https://arxiv.org/html/2006.14434v4)
+for maximal minors. For a generic matrix over any field and a fixed
+column labeling, the natural minors are a Gröbner basis under a
+diagonal term order exactly when the facet complex is lcm-closed.
+Necessity follows from a stronger forced span-completion rule. The
+proof is analytic, including ranks above eight; the finite certificates
+below remain available as historical and regression evidence. This
+does not change the separate fixed non-diagonal-order counterexample.
+
+中文：对角项序的 lcm-closed 充要判据已推广到任意行数、任意列数、
+任意域。证明不依赖计算枚举。固定非对角项序仍有下文的反例。
+
+Keywords: determinantal facet ideals, diagonal Gröbner bases, maximal
+minors, lcm-closed, Almousa and VandeBogert Question 2.18, all ranks,
+every characteristic, local span closure, cofactor descent.
+
 ## A non-lcm-closed maximal-minor Gröbner basis for a fixed term order
 
 [The counterexample](DFI-LCM-CLOSED-COUNTEREXAMPLE.md) addresses
@@ -284,8 +303,7 @@ over every field. The omission graph gives four cases: pairwise
 coprime leads, one full submatrix with its possible extra minor,
 two complete interval cliques, or all minors. It proves local
 interval-span closure for an r+2-column union analytically, using
-Eagon–Northcott row syzygies. It does not settle arbitrary unions or
-the unrestricted diagonal converse in ranks at least five.
+Eagon–Northcott row syzygies. The all-rank proof above extends the local rule to arbitrary unions.
 
 中文：当列数比行数多两列时，所有自然最大子式族已解析分类，
 任意域、任意行数（至少三行）成立；不主张适用于更宽并集。
@@ -298,8 +316,8 @@ rows, every field, and arbitrarily many columns. The induction closes
 forced facets on strictly smaller column unions before branching on a
 unit-coefficient irreducible term. It covers all 14, 87, 186, and 128
 overlapping configurations on 6–9 columns, then uses clique absorption.
-The reverse implication was already known. No claim for six or more
-rows or for non-diagonal orders is made.
+The reverse implication was already known. See the all-rank proof above
+for the extension beyond five rows; it still concerns diagonal orders.
 
 中文：对角项序下，五行的最大面子式是否组成 Gröbner 基，现在也有
 lcm-closed 的充要判据；任意列数及任意域成立。六行以上未由此证明。
@@ -315,10 +333,10 @@ through rank eight over every field and with arbitrary column count.
 A unit cofactor head gives full, explicit combinatorial forcing
 alternatives; the eight-row last local case checks 8,192 aligned
 fifteen-column pairs. This is still a result about diagonal orders and
-natural maximal minors; rank nine and above are not claimed.
+natural maximal minors. See the all-rank proof above for the extension.
 
 中文：新的余子式规则把对角项序的充要判据推进到八行，任意域、任意列数。
-八行的最后一档逐个检查 8,192 对十五列情形；不涉及非对角或九行以上。
+八行的最后一档逐个检查 8,192 对十五列情形；任意行数的解析证明见上文。
 
 Keywords: diagonal determinantal facet ideals, lcm-closed converse,
 rank eight, cofactor certificates, strict subunion interval growth,
