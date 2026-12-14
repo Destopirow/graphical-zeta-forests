@@ -95,3 +95,16 @@ with the all-denominator examples for two rows.
 Keywords: generalized binomial edge ideals, Rauh, multirow, mixed log
 canonical thresholds, LCT-polytope, half-integrality, triangle capacities,
 uncrossing, Fulton–MacPherson compactification.
+
+## Positive characteristic: split-prime F-pure thresholds
+
+[The split-prime threshold note](SPLIT-PRIME-FPT.md) gives exact
+F-pure thresholds and all finite Frobenius-level witnesses for the
+arbitrary-denominator graph family at every prime `p ≡ 1 (mod k)`.
+Both thresholds agree with the corresponding characteristic-zero log
+canonical thresholds. The prime varies with the denominator; no
+claim is made for the other congruence classes.
+
+Keywords: F-pure threshold, Frobenius powers, binomial edge ideal,
+positive characteristic, cyclotomic congruence, split prime, exact
+coefficient certificate, subcubic treewidth two.
